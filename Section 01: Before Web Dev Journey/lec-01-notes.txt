@@ -1,0 +1,50 @@
+WEB DEVELOPMENT ROADMAP BY HITESH CHOUDHARY
+
+PHASE 1:
+
+    1. Foundation of Web
+    2. Learn HTML
+    3. Learn CSS
+    4. Learn Tailwind
+    5. Learn JavaScript
+        5a. JS Foundation
+        5b. JS OOP
+        5c. DOM & BOM
+        5d. Advance JS
+        5e. JS Projects
+
+    After learning JavaScript, we have multiple paths that we can take:
+    -> Frontend Development
+    -> Backend Development
+
+    Course follows the Backend Development path so:
+
+    6. Nodejs & Projects
+    7. Databases Intro
+    8. Mega Backend Projects
+    9. Mongo Aggregation Pipelines
+    10. Deploy
+    11. Full Stack Projects
+        11a. Full Stack Auth Nextjs
+        11b. Build AI Powered SaaS (Nextjs, Prisma, Neon DB)
+        11c. QnA System - Full Stack
+
+    Other Backend technologies to learn:
+    -> SQL & PostgreSQL
+    -> Drizzle
+    -> Prisma
+
+    Now, if someone wants to follow Frontend Development path:
+    -> React & Projects
+
+PHASE 2 & 3:
+    There could be other sub-topics as well. However, for now, planned topics are:
+
+    1. Micro-services
+    2. Queue Sytems
+    3. Sockets
+    4. Docker
+    5. TensorFlow JS
+    6. AI - Langchain
+    7. Angular
+    

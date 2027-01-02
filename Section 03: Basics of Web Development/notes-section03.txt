@@ -1,0 +1,9 @@
+Suppose, my laptop needs to connect with chaicode.com (a website). My laptop and that website both have an IP address in formats like 192.168.2.5 but we cannot remember these addresses but DNS server can. Also, we cannot connect my laptop browser to chaicode.com directly. We need an ISP, Internet Service Provider. We connect with ISP, and ISP search the DNS, get the ip address and then connect to chaicode.com.
+
+
+Cloud Hosting Solutions:
+ - Google
+ - AWS
+ - Azure
+ - DO
+ - Linode
